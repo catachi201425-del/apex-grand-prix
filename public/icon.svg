@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b101b" />
+      <stop offset="60%" stop-color="#131926" />
+      <stop offset="100%" stop-color="#1f1018" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff4b58" />
+      <stop offset="100%" stop-color="#c91f2f" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)" />
+  <!-- Subtle diagonal speed stripes -->
+  <path d="M0 390 L240 0 L285 0 L45 390 Z" fill="rgba(255,255,255,0.035)" />
+  <path d="M220 512 L480 90 L512 90 L268 512 Z" fill="rgba(230,57,70,0.08)" />
+  <!-- Iconic APEX chevron emblem -->
+  <path d="M108 324 L218 134 L388 134 L350 198 L250 198 L214 260 L376 260 L338 324 Z" fill="url(#accent)" />
+  <!-- Racing white underline bar -->
+  <rect x="108" y="348" width="248" height="16" rx="3" fill="#f8fafc" />
+  <rect x="366" y="348" width="38" height="16" rx="3" fill="#f59e0b" />
+  <!-- Wordmark -->
+  <text x="256" y="424" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="60" letter-spacing="10">APEX GP</text>
+</svg>

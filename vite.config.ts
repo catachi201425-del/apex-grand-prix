@@ -4,15 +4,26 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 import {VitePWA} from 'vite-plugin-pwa';
+import {ensurePwaIcons} from './scripts/pwaIcons.ts';
 
 export default defineConfig(() => {
   return {
     plugins: [
+      {
+        name: 'ensure-pwa-png-icons',
+        configResolved(): void {
+          ensurePwaIcons(path.resolve(__dirname, 'public'));
+        },
+        closeBundle(error?: Error): void {
+          if (error) return;
+          ensurePwaIcons(path.resolve(__dirname, 'dist'));
+        },
+      },
       react(),
       tailwindcss(),
       VitePWA({
         registerType: 'autoUpdate',
-        injectRegister: false,
+        injectRegister: 'script',
         includeAssets: [
           'icon.svg',
           'apple-touch-icon.png',
